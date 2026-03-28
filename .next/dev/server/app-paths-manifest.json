@@ -1,0 +1,8 @@
+{
+  "/(app)/champions/page": "app/(app)/champions/page.js",
+  "/(app)/dashboard/page": "app/(app)/dashboard/page.js",
+  "/(app)/dpm/page": "app/(app)/dpm/page.js",
+  "/(app)/page": "app/(app)/page.js",
+  "/api/[region]/[...riot]/route": "app/api/[region]/[...riot]/route.js",
+  "/api/sync/route": "app/api/sync/route.js"
+}

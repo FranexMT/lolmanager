@@ -1,0 +1,3 @@
+{
+  "/api/[region]/[...riot]/route": "app/api/[region]/[...riot]/route.js"
+}

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/frank/.gemini/antigravity/scratch/lol-manager/src/app/%28app%29/page.jsx"],"sourcesContent":["'use client';\r\n\r\nimport { useEffect } from 'react';\r\nimport { useRouter } from 'next/navigation';\r\n\r\nexport default function AppHome() {\r\n    const router = useRouter();\r\n    useEffect(() => {\r\n        router.replace('/dashboard');\r\n    }, [router]);\r\n    return null;\r\n}\r\n"],"names":[],"mappings":";;;;AAEA;AACA;AAHA;;;AAKe,SAAS;IACpB,MAAM,SAAS,IAAA,+IAAS;IACxB,IAAA,kNAAS,EAAC;QACN,OAAO,OAAO,CAAC;IACnB,GAAG;QAAC;KAAO;IACX,OAAO;AACX"}}]
+}

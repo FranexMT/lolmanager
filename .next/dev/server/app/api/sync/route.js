@@ -1,0 +1,6 @@
+var R=require("../../../chunks/[turbopack]_runtime.js")("server/app/api/sync/route.js")
+R.c("server/chunks/node_modules_12893e6d._.js")
+R.c("server/chunks/[root-of-the-server]__33443836._.js")
+R.c("server/chunks/_next-internal_server_app_api_sync_route_actions_78e25bf5.js")
+R.m("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/src/app/api/sync/route.js [app-route] (ecmascript)\" } [app-route] (ecmascript)")
+module.exports=R.m("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/src/app/api/sync/route.js [app-route] (ecmascript)\" } [app-route] (ecmascript)").exports

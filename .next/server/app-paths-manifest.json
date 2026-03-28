@@ -1,0 +1,15 @@
+{
+  "/(app)/champions/page": "app/(app)/champions/page.js",
+  "/(app)/dashboard/page": "app/(app)/dashboard/page.js",
+  "/(app)/dpm/page": "app/(app)/dpm/page.js",
+  "/(app)/history/page": "app/(app)/history/page.js",
+  "/(app)/insights/page": "app/(app)/insights/page.js",
+  "/(app)/leaderboard/page": "app/(app)/leaderboard/page.js",
+  "/(app)/live/page": "app/(app)/live/page.js",
+  "/(app)/mastery/page": "app/(app)/mastery/page.js",
+  "/(app)/page": "app/(app)/page.js",
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/[region]/[...riot]/route": "app/api/[region]/[...riot]/route.js",
+  "/api/sync/route": "app/api/sync/route.js"
+}
